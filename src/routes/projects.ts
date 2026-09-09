@@ -7,6 +7,7 @@ import {
   updateProject,
   deleteProject,
 } from '../controllers/projectsController';
+import { requireApiKey } from '../middleware/requireApiKey';
 
 const router = Router();
 
@@ -20,12 +21,12 @@ router.get('/slug/:slug', getProjectBySlug);
 router.get('/:id', getProjectById);
 
 // POST /api/projects - create
-router.post('/', createProject);
+router.post('/', requireApiKey, createProject);
 
 // PUT /api/projects/:id - update
-router.put('/:id', updateProject);
+router.put('/:id', requireApiKey, updateProject);
 
 // DELETE /api/projects/:id - delete
-router.delete('/:id', deleteProject);
+router.delete('/:id', requireApiKey, deleteProject);
 
 export default router;

@@ -8,6 +8,7 @@ import {
   deleteTravel,
   getTravelStats 
 } from '../controllers/travelsController';
+import { requireApiKey } from '../middleware/requireApiKey';
 
 const router = Router();
 
@@ -24,12 +25,12 @@ router.get('/stats', getTravelStats);
 router.get('/:id', getTravelById);
 
 // POST /api/travels - Create new travel
-router.post('/', createTravel);
+router.post('/', requireApiKey, createTravel);
 
 // PUT /api/travels/:id - Update travel
-router.put('/:id', updateTravel);
+router.put('/:id', requireApiKey, updateTravel);
 
 // DELETE /api/travels/:id - Delete travel
-router.delete('/:id', deleteTravel);
+router.delete('/:id', requireApiKey, deleteTravel);
 
 export default router;
