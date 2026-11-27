@@ -1,0 +1,20 @@
+{
+  "slug": "compras-app",
+  "seo": {
+    "title": {
+      "es": "Compras App — lista de la compra compartida en tiempo real",
+      "en": "Compras App — a shared grocery list in real time"
+    },
+    "description": {
+      "es": "App móvil en React Native y Expo para compartir la lista de la compra entre varios dispositivos al instante, con backend propio en Node.js, Socket.io y MongoDB. En uso diario.",
+      "en": "A React Native and Expo mobile app to share the grocery list across devices instantly, with its own Node.js, Socket.io and MongoDB backend. Used every day."
+    },
+    "keywords": [
+      "lista de la compra compartida",
+      "app React Native",
+      "Expo",
+      "Socket.io",
+      "app en tiempo real"
+    ]
+  }
+}

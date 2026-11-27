@@ -1,0 +1,32 @@
+{
+  "slug": "portfolio",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "next-intl",
+    "Framer Motion",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Sentry",
+    "Vitest",
+    "Cypress"
+  ],
+  "seo": {
+    "title": {
+      "es": "Portfolio de Javi Magaldi — Next.js bilingüe con API propia",
+      "en": "Javi Magaldi's portfolio — bilingual Next.js with its own API"
+    },
+    "description": {
+      "es": "Portfolio personal en Next.js, bilingüe en español e inglés, con asistente de IA y una API REST propia en Node.js, Express y MongoDB que sirve los proyectos y los viajes.",
+      "en": "A personal portfolio in Next.js, bilingual in Spanish and English, with an AI assistant and its own Node.js, Express and MongoDB REST API serving projects and travels."
+    },
+    "keywords": [
+      "portfolio desarrollador web",
+      "Next.js",
+      "API REST Node.js",
+      "desarrollador full-stack",
+      "web bilingüe"
+    ]
+  }
+}

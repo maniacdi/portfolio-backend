@@ -1,0 +1,20 @@
+{
+  "slug": "ironlog",
+  "seo": {
+    "title": {
+      "es": "IronLog — app para crear rutinas y seguir tu progreso en el gimnasio",
+      "en": "IronLog — an app to build workout routines and track your progress"
+    },
+    "description": {
+      "es": "App móvil offline en React Native y Expo para crear rutinas, registrar series y ver el progreso, sin anuncios, suscripciones ni cuentas. Los datos se guardan en el móvil.",
+      "en": "An offline React Native and Expo app to build routines, log sets and see your progress, with no ads, subscriptions or accounts. Data stays on the phone."
+    },
+    "keywords": [
+      "app de gimnasio",
+      "registro de entrenamientos",
+      "React Native",
+      "Expo",
+      "app offline"
+    ]
+  }
+}

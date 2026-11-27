@@ -1,0 +1,20 @@
+{
+  "slug": "porra-mundial",
+  "seo": {
+    "title": {
+      "es": "Porra del Mundial — juego de predicciones para jugar con amigos",
+      "en": "World Cup Pool — a predictions game to play with friends"
+    },
+    "description": {
+      "es": "Juego web de predicciones del Mundial: cada amigo mete sus marcadores y la clasificación se calcula sola. JavaScript con Supabase como backend, desplegado en Vercel.",
+      "en": "A World Cup predictions web game: each friend enters their scores and the standings update on their own. JavaScript with Supabase as the backend, deployed on Vercel."
+    },
+    "keywords": [
+      "porra del Mundial",
+      "juego de predicciones",
+      "Supabase",
+      "JavaScript",
+      "app web"
+    ]
+  }
+}
