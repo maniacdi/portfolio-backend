@@ -1,0 +1,46 @@
+{
+  "slug": "labesco",
+  "title": "Labescodental",
+  "category": "web",
+  "status": "production",
+  "featured": true,
+  "order": 3,
+  "year": 2026,
+  "tagline": {
+    "es": "Web nueva para un laboratorio protésico dental que trabaja para clínicas",
+    "en": "A new website for a dental prosthetics lab that works for clinics"
+  },
+  "summary": {
+    "es": "Labescodental es un laboratorio protésico dental de Santander que fabrica prótesis fijas y sobre implantes para clínicas. Su web vivía en un WordPress gestionado por IONOS que pagaban cada mes sin poder tocarlo. La rehice en Next.js, la pasé a Vercel y a un dominio nuevo, y la rediseñé para que la clínica que llega pueda mandar un caso en un minuto.",
+    "en": "Labescodental is a dental prosthetics lab in Santander that makes fixed and implant-supported prostheses for clinics. Its website lived on a WordPress managed by IONOS that they paid for every month without being able to change it. I rebuilt it in Next.js, moved it to Vercel and a new domain, and redesigned it so a clinic that lands on it can send a case in a minute."
+  },
+  "problem": {
+    "es": "La web estaba atada al plan de IONOS: un WordPress con su constructor, caro para lo que era y difícil de cambiar. El contenido estaba anticuado, con fotos pequeñas y formatos de trabajo que el laboratorio ya no usa, y no había una forma clara de que un odontólogo mandara un caso. Además, cambiar de proveedor no podía costar las visitas que ya llegaban por buscadores.",
+    "en": "The site was tied to the IONOS plan: a WordPress with its page builder, expensive for what it was and hard to change. The content was dated, with small photos and working formats the lab no longer uses, and there was no clear way for a dentist to send a case. On top of that, switching providers couldn't cost the traffic already coming from search engines."
+  },
+  "solution": {
+    "es": "Copié la web antigua como referencia y la reconstruí en Next.js con Tailwind, desplegada en Vercel, manteniendo las mismas URLs. El diseño es sobrio y propio de un laboratorio: catálogo de lo que fabrican, el proceso en tres pasos, un carrusel de trabajos y una galería con las fotos actuales. El botón «Envíanos un caso» abre un formulario en modal que llega por correo con Resend, con la respuesta dirigida a la clínica que escribe y protección antispam (campo trampa, trampa de tiempo y Cloudflare Turnstile opcional). Para Google, cada página lleva su URL canónica y datos estructurados de negocio local, y al compartir la web sale una imagen generada en el build. Las páginas se publican u ocultan desde un archivo de configuración, lo que permitió lanzarla por partes, y el botón de WhatsApp se activa con una variable en Vercel. El dominio pasó a labesco.es, con la versión www redirigiendo a la principal.",
+    "en": "I copied the old site as a reference and rebuilt it in Next.js with Tailwind, deployed on Vercel, keeping the same URLs. The design is restrained and fits a lab: a catalogue of what they make, the process in three steps, a work carousel and a gallery with current photos. The «Send us a case» button opens a form in a modal that arrives by email through Resend, with replies going to the clinic that wrote and spam protection (honeypot, time trap and optional Cloudflare Turnstile). For Google, every page has its canonical URL and local-business structured data, and sharing the site shows an image rendered at build time. Pages are published or hidden from a config file, which let the site launch in stages, and the WhatsApp button is switched on with a Vercel variable. The domain moved to labesco.es, with the www version redirecting to the main one."
+  },
+  "stack": ["Next.js", "TypeScript", "Tailwind", "Resend", "Vercel"],
+  "demo": "https://labesco.es",
+  "coverImage": "/images/projects/labesco/cover.webp",
+  "images": ["/images/projects/labesco/cover.webp"],
+  "seo": {
+    "title": {
+      "es": "Labescodental — web para un laboratorio protésico dental en Santander",
+      "en": "Labescodental — website for a dental prosthetics lab in Santander"
+    },
+    "description": {
+      "es": "Caso real: migración de un WordPress de IONOS a Next.js en Vercel para un laboratorio dental, con rediseño, formulario de casos con Resend y SEO local.",
+      "en": "Real case study: moving a dental lab's IONOS WordPress to Next.js on Vercel, with a redesign, a case form with Resend and local SEO."
+    },
+    "keywords": [
+      "web para laboratorio dental",
+      "migrar WordPress a Next.js",
+      "web a medida Santander",
+      "Next.js",
+      "laboratorio protésico Santander"
+    ]
+  }
+}
